@@ -1,0 +1,7 @@
+celery[redis]==5.6.0
+Django==6.0.5
+djangorestframework==3.17.1
+gunicorn==23.0.0
+httpx==0.28.1
+mysqlclient==2.2.8
+python-decouple==3.8

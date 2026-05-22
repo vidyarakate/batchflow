@@ -1,0 +1,15 @@
+BATCH_PENDING = "pending"
+BATCH_PROCESSING = "processing"
+BATCH_COMPLETED = "completed"
+BATCH_PARTIALLY_FAILED = "partially_failed"
+
+ITEM_PENDING = "pending"
+ITEM_PROCESSING = "processing"
+ITEM_COMPLETED = "completed"
+ITEM_FAILED = "failed"
+
+MAX_RETRIES = 5
+
+CHUNK_SIZE = 25
+
+MAX_CONCURRENT_REQUESTS = 10
